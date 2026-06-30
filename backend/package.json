@@ -1,0 +1,36 @@
+{
+  "name": "citadel",
+  "version": "1.0.0",
+  "description": "backend api for LAU project",
+  "keywords": [
+    "api",
+    "epitech",
+    "nice"
+  ],
+  "homepage": "https://github.com/LAU-Project/Minas-Tirith-Citadel#readme",
+  "bugs": {
+    "url": "https://github.com/LAU-Project/Minas-Tirith-Citadel/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/LAU-Project/Minas-Tirith-Citadel.git"
+  },
+  "license": "ISC",
+  "author": "LAU project",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx src/index.ts"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "^22.0.5",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.0.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
