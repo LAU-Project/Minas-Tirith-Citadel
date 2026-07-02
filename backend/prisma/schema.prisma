@@ -13,18 +13,22 @@ datasource db {
 }
 
 model User {
-  id        String     @id @default(cuid())
-  name      String
-  lastname  String
-  isAdmin   Boolean    @default(false)
-  photo     String?
+  id          String     @id @default(cuid())
+  email       String     @unique
+  microsoftId String?    @unique
+  name        String
+  lastname    String
+  role        Role       @default(MEMBER)
+  photo       String?
+  gardes      DateTime[] @db.Date
+  activities  Activity[] @relation("ActivityCreatedBy")
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+}
 
-  gardes    DateTime[] @db.Date
-
-  activities Activity[] @relation("ActivityCreatedBy")
-
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+enum Role {
+  MEMBER
+  ADMIN
 }
 
 model Activity {
