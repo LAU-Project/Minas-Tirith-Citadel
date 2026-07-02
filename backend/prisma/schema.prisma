@@ -17,7 +17,8 @@ model User {
   email       String     @unique
   microsoftId String?    @unique
   name        String
-  lastname    String
+  lastname    String?
+  discord     String?
   role        Role       @default(MEMBER)
   photo       String?
   gardes      DateTime[] @db.Date
